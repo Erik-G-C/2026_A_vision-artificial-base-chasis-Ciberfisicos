@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-11-17T18:48:41",
+  "weights": "models/yolo26/best.pt",
+  "mAP50": 0.8847651008375329,
+  "mAP50_95": 0.8769279934146619,
+  "precision": 0.9900094712764165,
+  "recall": 0.7979415842943811,
+  "AP50_per_class": [
+    0.8958500113738611,
+    0.8736801903012047
+  ],
+  "run_dir": "runs/yolo26/yolo26n_base_chasis_v1 (no incluido)",
+  "best_backup": "models/yolo26/best.pt",
+  "last_backup": "models/yolo26/last.pt",
+  "sin_pieza_conf_threshold": 0.25,
+  "sin_pieza_false_positive_images": 0,
+  "sin_pieza_total_images": 129,
+  "sin_pieza_false_positive_rate": 0,
+  "dataset_yaml": "Dataset_Detection_V1/data.yaml (no incluido)",
+  "path_note": "Rutas expresadas de forma relativa al proyecto; datasets y directorios de ejecución no se distribuyen."
+}

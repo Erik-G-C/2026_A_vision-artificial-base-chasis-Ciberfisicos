@@ -1,0 +1,11 @@
+model,split,class,images,instances,precision,recall,mAP50,mAP50_95,notes
+RNC,Validation,all,893,,1,1,,,893/893 correct; accuracy=1.0000
+RNC,Test,all,960,,0.999,0.999,,,959/960 correct; accuracy=0.9990
+RNC,External_phone,all,20,,,,,,16/20 correct; accuracy=0.80; no external Sin_pieza
+YOLO26 Nano,Validation,all,893,928,0.987,0.825,0.902,0.887,
+YOLO26 Nano,Validation,Base,378,444,0.994,0.849,0.919,0.9,
+YOLO26 Nano,Validation,Chasis,393,484,0.98,0.801,0.886,0.873,
+YOLO26 Nano,Test,all,960,1037,0.99,0.798,0.885,0.877,
+YOLO26 Nano,Test,Base,383,465,1.0,0.806,0.896,0.883,
+YOLO26 Nano,Test,Chasis,452,572,0.98,0.79,0.874,0.871,
+YOLO26 Nano,Test,Sin_pieza,129,0,,,,,0 images with >=1 box at conf>=0.25

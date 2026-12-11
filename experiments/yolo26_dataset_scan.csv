@@ -1,0 +1,10 @@
+split,class,images,boxes,negative_images
+Train,Base,11020,13273,0
+Train,Chasis,11800,14158,0
+Train,Sin_pieza,3740,0,3740
+Validation,Base,377,443,0
+Validation,Chasis,393,485,0
+Validation,Sin_pieza,123,0,123
+Test,Base,379,461,0
+Test,Chasis,452,576,0
+Test,Sin_pieza,129,0,129

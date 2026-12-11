@@ -1,0 +1,71 @@
+# Parámetros documentados para la corrida de referencia de YOLO26 Nano.
+model: yolo26n.pt
+model_family: YOLO26 Nano
+ultralytics: 8.4.18
+python: 3.12.3
+pytorch: 2.10.0+cu128
+hardware:
+  device: 0
+  gpu: NVIDIA GeForce RTX 3060
+  memory_visible_gib: 11.62
+classes:
+  0: Base
+  1: Chasis
+negative_class:
+  name: Sin_pieza
+  representation: empty_label_file
+train:
+  epochs: 100
+  patience: 20
+  imgsz: 640
+  batch: 16
+  workers: 4
+  seed: 42
+  deterministic: true
+  cache: false
+  amp: true
+  pretrained: true
+  optimizer: auto
+  resolved_optimizer: MuSGD
+  lr0: 0.01
+  lrf: 0.01
+  momentum_requested_but_ignored_by_auto: 0.937
+  momentum_resolved: 0.9
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  box: 7.5
+  cls: 0.5
+  dfl: 1.5
+  mosaic: 1.0
+  close_mosaic: 10
+  fliplr: 0.5
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  scale: 0.5
+  translate: 0.1
+  erasing: 0.4
+observed:
+  stopped_epoch: 28
+  best_epoch: 8
+  duration_hours: 1.958
+  fused_layers: 122
+  fused_parameters: 2375226
+  fused_gflops: 5.2
+  dataset_boxes_at_training_scan:
+    train: 27431
+    validation: 928
+    test: 1037
+    total: 29396
+metrics_test:
+  precision: 0.990
+  recall: 0.798
+  map50: 0.885
+  map50_95: 0.877
+sin_pieza_test:
+  images: 129
+  confidence_threshold: 0.25
+  false_positive_images: 0
+notes:
+  - Prior audit recorded 28974 boxes, 422 fewer than the training scan; reason not known.
+  - Benchmark 4.39 ms/image was synthetic CUDA input, not camera end-to-end latency.

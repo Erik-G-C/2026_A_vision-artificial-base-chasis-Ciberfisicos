@@ -1,0 +1,9 @@
+# Plantilla Ultralytics; ajustar rutas relativas al directorio de datos local.
+path: ../Dataset_Detection_V1
+train: images/Train
+val: images/Validation
+# El split test se evaluó de forma explícita con split="test" en el notebook.
+test: images/Test
+names:
+  0: Base
+  1: Chasis

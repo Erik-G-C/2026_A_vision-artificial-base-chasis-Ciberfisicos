@@ -1,0 +1,291 @@
+{
+  "repository_name": "2026_A_vision-artificial-base-chasis-Ciberfisicos",
+  "language": "es",
+  "manifest_policy": {
+    "self_entry_excluded": true,
+    "reason": "El manifiesto se excluye de su propia lista para evitar una referencia circular del hash SHA-256."
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 493,
+      "sha256": "2fa9b89cdb601f62e508c5a8d91bb0cac84d16e796a05670cc010cdd83de04fa"
+    },
+    {
+      "path": "assets/comparativa_fps_hp.png",
+      "size_bytes": 52198,
+      "sha256": "69b6fa69b988d7c56a3ca7061c88020bbdde3fa623b2e0dff546e85ef708d9ba"
+    },
+    {
+      "path": "assets/dataset_distribucion_iluminacion.jpg",
+      "size_bytes": 60854,
+      "sha256": "84678e61910d9a0bb885763bf8ff881f2f1d68abcd74d8955c4cbb8e97af4751"
+    },
+    {
+      "path": "assets/flujo_proyecto.png",
+      "size_bytes": 108044,
+      "sha256": "5b6d4629e5c947d32875062bd9595e9e6dbaaff307406c7be6f3c7ba1182ef38"
+    },
+    {
+      "path": "assets/keras_inferencia_hp.jpg",
+      "size_bytes": 118869,
+      "sha256": "5a839d487d89d087cbef771507be5d94d625b26306faba0d0644a6cd8883fecf"
+    },
+    {
+      "path": "assets/piezas_base_chasis.jpg",
+      "size_bytes": 22034,
+      "sha256": "a122e1908c13c5019aff012a712b91ec4a42c1aef35b571d7ba230e1362b8456"
+    },
+    {
+      "path": "assets/rnc_curvas_entrenamiento.jpg",
+      "size_bytes": 54637,
+      "sha256": "c68398e28946e7e815568a4f27bd167796c6cc4742310d59a94d2a19636eaeb3"
+    },
+    {
+      "path": "assets/rnc_matriz_confusion_test.jpg",
+      "size_bytes": 53066,
+      "sha256": "9e915c28ee81153dc28ce9bd274bbd60dece401c51ff0640704129d76188e586"
+    },
+    {
+      "path": "assets/rnc_prueba_externa.jpg",
+      "size_bytes": 158298,
+      "sha256": "2361bb0eea6737c19dff40a3836d7fd188bfcdab072bbdddcb553dabf7e7b5d3"
+    },
+    {
+      "path": "assets/yolo_configuracion_entrenamiento.jpg",
+      "size_bytes": 257932,
+      "sha256": "5169892ea9a983c9af40d47c058e5b00034720261592d2687957ae69d1c08918"
+    },
+    {
+      "path": "assets/yolo_curvas_resultados.jpg",
+      "size_bytes": 89887,
+      "sha256": "24aad115da0cd2af691d0918d9b2a638d4b8f7e56a65977218ec693fcb219d2f"
+    },
+    {
+      "path": "assets/yolo_inferencia_hp.jpg",
+      "size_bytes": 118739,
+      "sha256": "e0608a5b6c132fdc2e0b662997879a7da9605b70489c8b5affc283b94aa2847e"
+    },
+    {
+      "path": "assets/yolo_matriz_confusion_validation.jpg",
+      "size_bytes": 11208,
+      "sha256": "057e53deaa3600b34d98fe483a73b901abf2f0297646e49df73640990f55a1bd"
+    },
+    {
+      "path": "configs/data_detection.yaml",
+      "size_bytes": 279,
+      "sha256": "c28238a12404892fb7a4e55a49eb78bdc16d6237987b3b9b4fe78ac2b2d9933c"
+    },
+    {
+      "path": "configs/rnc_training_reference.yaml",
+      "size_bytes": 1424,
+      "sha256": "e5b07c5bb408bcfde2947afb40be5f05be432bbc0d3cbe5a4cde56d7caacf594"
+    },
+    {
+      "path": "configs/yolo26_training_reference.yaml",
+      "size_bytes": 1450,
+      "sha256": "46c0cd91dba7030d1719d672286013cbc86b4bf05bfd052ee4226c94a0bb8a90"
+    },
+    {
+      "path": "docs/01-alcance-y-metodologia.md",
+      "size_bytes": 2460,
+      "sha256": "1674d0e4fd2e43b38de3ae8ed1941662e95796cb0ede279fd674f7dfd451acc0"
+    },
+    {
+      "path": "docs/02-dataset-rnc.md",
+      "size_bytes": 3594,
+      "sha256": "c5e577d796d9c6b31a83ed5f2f1ba562a09b74b908206b4910832571641a4774"
+    },
+    {
+      "path": "docs/03-arquitectura-y-entrenamiento-rnc.md",
+      "size_bytes": 3234,
+      "sha256": "3f17b6bb6a681af102a6f54698a55c634723bdb325d032351b8b92ac60c18aef"
+    },
+    {
+      "path": "docs/04-resultados-rnc-y-generalizacion.md",
+      "size_bytes": 2331,
+      "sha256": "9896f6a9b15ee9363b4e49f289104340cb7de8f67479c43954a3971ded08c8f4"
+    },
+    {
+      "path": "docs/05-dataset-y-etiquetado-yolo.md",
+      "size_bytes": 3008,
+      "sha256": "973e7527e1d9ac98f96bb844f0f6295f478a670ca2d06622c28e439f281bb9e7"
+    },
+    {
+      "path": "docs/06-entrenamiento-yolo26.md",
+      "size_bytes": 3107,
+      "sha256": "18a5971bb4b9f20f37893c8fefbad2f0009b2dc1d4ee8b297c0aa716bb948a74"
+    },
+    {
+      "path": "docs/07-inferencia-hp.md",
+      "size_bytes": 3569,
+      "sha256": "6e11ef405a5406d268736236594d08b91f58927eb076ba6292fee71cee01b7d6"
+    },
+    {
+      "path": "docs/08-incidencias-y-soluciones.md",
+      "size_bytes": 2771,
+      "sha256": "f69dbda57da658378a68d970dd5e9fb001cf598558b0834343b09498552698cd"
+    },
+    {
+      "path": "docs/09-limitaciones-y-trabajo-futuro.md",
+      "size_bytes": 2188,
+      "sha256": "d613cca9b12ec6d161829f191edd664451cd3edf6e6015b661acb1a681ef94f9"
+    },
+    {
+      "path": "examples/ejecucion_inferencia_hp.md",
+      "size_bytes": 1073,
+      "sha256": "a2cbbff56ad9e6d184c51c4be783fe4687857523e644eee53ceb618eb57ec38b"
+    },
+    {
+      "path": "experiments/resumen_evaluacion.json",
+      "size_bytes": 769,
+      "sha256": "6c8a967884d37a71e1f4a29eafc590a3388c2848f2c9d2537d06d31bba6e7c57"
+    },
+    {
+      "path": "experiments/summary_metrics.csv",
+      "size_bytes": 711,
+      "sha256": "26d50010be64068348f3e7429fe1682f73a1375c332482feb19133835cd9fb4e"
+    },
+    {
+      "path": "experiments/yolo26_dataset_scan.csv",
+      "size_bytes": 283,
+      "sha256": "263a7ea5bc6223c3b8e7d12bfa3821569ad959d3331dc4e8e18022e0f313af8c"
+    },
+    {
+      "path": "LICENSE-STATUS.md",
+      "size_bytes": 964,
+      "sha256": "a76d0cab8e8cfbc4328dc472664e36e021678a97cefaaf1b9447f8049be8a373"
+    },
+    {
+      "path": "models/README.md",
+      "size_bytes": 1149,
+      "sha256": "98c7293b32facdc49769ffbe7e3462b6b2b262ca858205666abff97911d3550b"
+    },
+    {
+      "path": "models/rnc/modelo_mejor.keras",
+      "size_bytes": 1371933,
+      "sha256": "616db2879596f6783efe628c3b416cf68fa31381fe8015df01a416d7b68157b7"
+    },
+    {
+      "path": "models/yolo26/best.pt",
+      "size_bytes": 5362501,
+      "sha256": "f009cb8107b053794f2869f9b9ef8d97774acc7ad0a7c3751a8fd2e969e33c9d"
+    },
+    {
+      "path": "models/yolo26/last.pt",
+      "size_bytes": 5362501,
+      "sha256": "ed4bd694d8381b974f435346ce5d207f61bcb608f987202c1f5fdc02a01f94bb"
+    },
+    {
+      "path": "notebooks/README.md",
+      "size_bytes": 1710,
+      "sha256": "4296ce584d38ad4be497abb336153a76643dabf5144970bbb5e72692062d5448"
+    },
+    {
+      "path": "notebooks/rnc/entrenamiento_RNC_V8_tres_clases.ipynb",
+      "size_bytes": 4036783,
+      "sha256": "68502d9c65715953435aab6f6ed73b120aaae5aa7c6ae7c0a8555c6ca88d3c27"
+    },
+    {
+      "path": "notebooks/yolo26/Entrenamiento_YOLO26N_Base_Chasis_visualizacion_carga_opcional.ipynb",
+      "size_bytes": 25224,
+      "sha256": "04acc038d6dd6bcf8baa05a0589e0e29ddc88f11c2830537266c6fbba08e82f1"
+    },
+    {
+      "path": "notebooks/yolo26/Entrenamiento_YOLO26N_Base_Chasis_visualizacion_sanitizado_previo.ipynb",
+      "size_bytes": 80835,
+      "sha256": "830a8a2c9338886820e845171434cb0cdea35a0ff5261e1c5c4296506ad02085"
+    },
+    {
+      "path": "notebooks/yolo26/Entrenamiento_YOLO26N_Base_Chasis_visualizacion.ipynb",
+      "size_bytes": 80202,
+      "sha256": "887fbe6d73e59b9e1f3132568e202d5034866b042ce1c2cee10e682bdd78c5f1"
+    },
+    {
+      "path": "notebooks/yolo26/Entrenamiento_YOLO26N_Base_Chasis.ipynb",
+      "size_bytes": 75666,
+      "sha256": "70d47eac9df555974d39e809081995c5ea6c08cf5cfa3d7389ea6840933e5def"
+    },
+    {
+      "path": "provenance/asset_manifest.json",
+      "size_bytes": 999,
+      "sha256": "78c8e4d978c7b8ad7ee57609f7880228ba47adcb43a2d1808797140f3daef854"
+    },
+    {
+      "path": "provenance/README.md",
+      "size_bytes": 2782,
+      "sha256": "42dd8586e30bf39f8b3bfba666ba4e54ff5e8685b6ea63719a07a4f26dab360b"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 31246,
+      "sha256": "e1ac779301b3217c90f4e31748259ecd1c314ab375a4456691b10c5d1cf3f749"
+    },
+    {
+      "path": "reports/Computo_Cognitivo_Reporte.pdf",
+      "size_bytes": 2578725,
+      "sha256": "b976be06c39b10c1315eaffae1b3944f103210f83f330110a44a15434e02fff1"
+    },
+    {
+      "path": "reports/README.md",
+      "size_bytes": 705,
+      "sha256": "b88bfde2913177615d4946b88bbbd0df8c77558b6de8a242bb55caac1d302504"
+    },
+    {
+      "path": "scripts/augment_dataset_v4.py",
+      "size_bytes": 21789,
+      "sha256": "f4af8009289f28c1fde8db6e651ce9e33762d3c6a07188d2ffa8b3ce691d289c"
+    },
+    {
+      "path": "scripts/corregir_etiquetas_auditoria_v1.py",
+      "size_bytes": 6714,
+      "sha256": "a14b43366c2a463b8b33951ab3f8d5df17f1bccfecea2012e92086ccc7095737"
+    },
+    {
+      "path": "scripts/generar_mosaicos_inspeccion.py",
+      "size_bytes": 3445,
+      "sha256": "2e2cb5c1991437fcc857a46ee431ea9adf481205c71b3d823d7bfe721f8882f1"
+    },
+    {
+      "path": "scripts/inspeccionar_aumentaciones_sin_cajas.py",
+      "size_bytes": 4120,
+      "sha256": "27ddf80c329acf6fc43e97309daa329b1b264e0ed38b6b6d28d7fe1735887f6d"
+    },
+    {
+      "path": "scripts/integrar_etiquetas_sift.py",
+      "size_bytes": 2765,
+      "sha256": "d732fb94deeb636f0eec8c7a663f065ecbf0be4609b2d2833d46a231fa1a6dd5"
+    },
+    {
+      "path": "scripts/preetiquetar_dataset_v4.py",
+      "size_bytes": 7579,
+      "sha256": "252c141595134aae6b4b8c156e360ef4e20f9a0160a57bca94a17d0841849830"
+    },
+    {
+      "path": "scripts/procesar_etiquetas_sift.py",
+      "size_bytes": 11101,
+      "sha256": "0447f8986ddf959015b2b9bf6f19225756d60eeb70e23a2014b11b3e79bbb125"
+    },
+    {
+      "path": "scripts/README.md",
+      "size_bytes": 3057,
+      "sha256": "337237662f5c824b2a47ba33121cd8c01b55d9ec933f87becf376914e68fed81"
+    },
+    {
+      "path": "scripts/revisar_etiquetas_sift.py",
+      "size_bytes": 2198,
+      "sha256": "2b8b50759dde3e508dcd4e74e7c9ad95b7839eabc26f003571d167be2f2260e6"
+    },
+    {
+      "path": "scripts/seleccionar_muestra_yolo.py",
+      "size_bytes": 9232,
+      "sha256": "6c631ea523167f04929414c14ff6d4544f221624005befe0d3423d0d99684e28"
+    }
+  ],
+  "caveats": [
+    "Los pesos de referencia YOLO26 Nano (best.pt y last.pt) y el checkpoint RNC multiclase (modelo_mejor.keras) sí están incluidos. No se incluyen datasets, vídeos, el modelo inicial y el checkpoint piloto de YOLO.",
+    "Se incluyen los notebooks de entrenamiento de RNC V8 y las variantes YOLO26. Las rutas absolutas de las salidas se sustituyeron por RUTA_LOCAL_PROYECTO; los datasets siguen siendo necesarios localmente.",
+    "Se incluyen nueve scripts auxiliares de preparación, preetiquetado y auditoría de datos/etiquetas. Los dos programas finales de inferencia de cámara HP no están incluidos como fuentes.",
+    "El reporte técnico PDF está incluido sin la portada del original (nombres, matrículas y datos del curso). El repositorio no asigna licencia de redistribución; revisar permisos antes de mantenerlo público."
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "assets/comparativa_fps_hp.png",
+    "size_bytes": 52198
+  },
+  {
+    "file": "assets/dataset_distribucion_iluminacion.jpg",
+    "size_bytes": 60854
+  },
+  {
+    "file": "assets/flujo_proyecto.png",
+    "size_bytes": 108044
+  },
+  {
+    "file": "assets/keras_inferencia_hp.jpg",
+    "size_bytes": 118869
+  },
+  {
+    "file": "assets/piezas_base_chasis.jpg",
+    "size_bytes": 22034
+  },
+  {
+    "file": "assets/rnc_curvas_entrenamiento.jpg",
+    "size_bytes": 54637
+  },
+  {
+    "file": "assets/rnc_matriz_confusion_test.jpg",
+    "size_bytes": 53066
+  },
+  {
+    "file": "assets/rnc_prueba_externa.jpg",
+    "size_bytes": 158298
+  },
+  {
+    "file": "assets/yolo_configuracion_entrenamiento.jpg",
+    "size_bytes": 257932
+  },
+  {
+    "file": "assets/yolo_curvas_resultados.jpg",
+    "size_bytes": 89887
+  },
+  {
+    "file": "assets/yolo_inferencia_hp.jpg",
+    "size_bytes": 118739
+  },
+  {
+    "file": "assets/yolo_matriz_confusion_validation.jpg",
+    "size_bytes": 11208
+  }
+]
