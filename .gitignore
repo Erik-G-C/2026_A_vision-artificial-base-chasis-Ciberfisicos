@@ -1,0 +1,33 @@
+# Python y entornos locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.venv_*/
+.env
+
+# Datasets y material de captura (no se distribuyen en este repo)
+Dataset_*/
+datasets/
+Prueba_Externa_V1/
+CVAT_*/
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Salidas regenerables de entrenamiento y evaluación
+runs/
+corridas/
+*.cache
+.ipynb_checkpoints/
+
+# Formatos de exportación opcionales; los checkpoints versionados en models/ sí se conservan
+*.onnx
+*.engine
+
+# Temporales del sistema y logs
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
